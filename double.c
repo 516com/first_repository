@@ -19,4 +19,4 @@ printf("  s_2=%f\n v_1=%f\n s_3=%f\n",s_2,v_1,s_3);
 
 return 0;
 
-}
+}  
