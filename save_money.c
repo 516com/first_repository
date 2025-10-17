@@ -16,9 +16,9 @@ int main() {
     double plan_4 = money * pow(1 + r_1/4.0, 20);
 
     //  输出各种结果
-    printf("方案1(直接存5年):%.2f元\n",plan_1);
-    printf("方案2(先2年后3年):%.2f元\n",plan_2);
-    printf("方案3(先3年后2年):%.2f元\n",plan_3);
-    printf("方案4(活期存款):%.2f元\n",plan_4);
+    printf("%.2f\n",plan_1);
+    printf("%.2f\n",plan_2);
+    printf("%.2f\n",plan_3);
+    printf("%.2f\n",plan_4);
     return 0;
 }
