@@ -2,20 +2,20 @@
 #include <math.h>
 
 int main() {
-    //  åˆå§‹åŒ–æ‰€æœ‰å˜é‡
+    //  ³õÊ¼»¯ËùÓĞ±äÁ¿
     double money = 1000.0;
     double r_4 = 0.0414;
     double r_3 = 0.0468;
     double r_2 = 0.054;
     double r_1 = 0.0585;
     
-    //  è®¡ç®—å„ç§å­˜é’±æ–¹å¼
+    //  ¼ÆËã¸÷ÖÖ´æÇ®·½Ê½
     double plan_1 = money * pow(1 + r_1, 5);
     double plan_2 = money * pow(1 + r_2, 2) * pow( 1 + r_3, 3);
     double plan_3 = money * pow(1 + r_3, 2) * pow(1 + r_2, 3);
     double plan_4 = money * pow(1 + r_1/4.0, 20);
 
-    //  è¾“å‡ºå„ç§ç»“æœ
+    //  Êä³ö¸÷ÖÖ½á¹û
     printf("%.2f\n",plan_1);
     printf("%.2f\n",plan_2);
     printf("%.2f\n",plan_3);

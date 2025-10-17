@@ -5,12 +5,12 @@ int main(){
     int john_score;
     mike_score=99;
     john_score=66;
-    printf("mike鐨勬垚缁╂槸%d鍒哱n",mike_score);
-    printf("john鐨勬垚缁╂槸%d鍒哱n",john_score);
+    printf("mike的成绩是%d分\n",mike_score);
+    printf("john的成绩是%d分\n",john_score);
     mike_score=john_score;
     john_score=99;
-    printf("mike鐨勬垚缁╂槸%d鍒哱n",mike_score);
-    printf("john鐨勬垚缁╂槸%d鍒哱n",john_score);
+    printf("mike的成绩是%d分\n",mike_score);
+    printf("john的成绩是%d分\n",john_score);
     
 
     return 0;
