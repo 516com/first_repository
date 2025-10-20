@@ -19,7 +19,7 @@ int main (){
 
     //进行输入验证，用if条件语句进行判定
     if (family_size <= 0){
-        printf("错误：家庭成员数量必须大于0");
+        printf("错误:家庭成员数量必须大于0");
         return 1;
 
     }
