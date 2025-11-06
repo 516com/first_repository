@@ -4,4 +4,13 @@
 *.obj
 .vscode/
 *.swp
+node_modules/
+vendor/
+build/
+dist/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
 
